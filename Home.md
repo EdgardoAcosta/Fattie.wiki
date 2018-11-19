@@ -1,6 +1,6 @@
 # Welcome to the Fattie wiki!
 
-En esta sección encontraras los recursos necesarios para comenzar con tu primer proyecto utilizando **Fttie**
+En esta sección encontraras los recursos necesarios para comenzar con tu primer proyecto utilizando **Fattie**
 
 * [Hello World!](https://github.com/EdgardoAcosta/Fattie/wiki/Hellow_World)
 * [Variables](https://github.com/EdgardoAcosta/Fattie/wiki/Variables)
