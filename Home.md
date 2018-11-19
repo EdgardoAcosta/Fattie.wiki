@@ -3,6 +3,6 @@
 En esta sección encontraras los recursos necesarios para comenzar con tu primer proyecto utilizando **Fttie**
 
 * [Hello World!](https://github.com/EdgardoAcosta/Fattie/wiki/Hellow_World)
-* Variables
+* [Variables](https://github.com/EdgardoAcosta/Fattie/wiki/Variables)
 * Functions
 * Special functions
