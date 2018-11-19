@@ -1,5 +1,3 @@
-# Functions
-
 
 Function declaration
 > The structure of a function is: function_name (ParamType : param) and a optional return type  
