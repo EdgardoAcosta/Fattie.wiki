@@ -2,7 +2,7 @@
 
 En esta sección encontraras los recursos necesarios para comenzar con tu primer proyecto utilizando **Fttie**
 
-* Hellow World!
+* [Hello World!](https://github.com/EdgardoAcosta/Fattie/wiki/Hellow_World)
 * Variables
 * Functions
 * Special functions
