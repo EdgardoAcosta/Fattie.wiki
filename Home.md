@@ -4,5 +4,5 @@ En esta sección encontraras los recursos necesarios para comenzar con tu primer
 
 * [Hello World!](https://github.com/EdgardoAcosta/Fattie/wiki/Hellow_World)
 * [Variables](https://github.com/EdgardoAcosta/Fattie/wiki/Variables)
-* Functions
+* [Functions](https://github.com/EdgardoAcosta/Fattie/wiki/Functions)
 * Special functions
